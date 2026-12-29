@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="32" viewBox="0 0 101 32" role="img" aria-label="Whisper">
+  <title>Whisper</title>
+  <rect x=".5" y=".5" width="100" height="31" rx="7" fill="#0f2333" stroke="#2c5670"/>
+  <g transform="translate(7.5 5.5) scale(0.875)" fill="#66D4FF"><path stroke="#66D4FF" stroke-width="2.4" stroke-linecap="round" d="M2 10v4M6 6v12M10 2v20M14 8v8M18 5v14M22 10v4"/></g>
+  <text x="35" y="20.55" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#f4f8ff">Whisper</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="204" viewBox="0 0 840 204" role="img" aria-labelledby="title description">
+  <title id="title">TaskFlow · Mean workflow latency</title>
+  <desc id="description">Four parallelizable 240 millisecond delays on an Apple M1, 30 measured workflows per configuration. One slot took 1,247.62 ms, four slots took 327.89 ms.</desc>
+  <rect width="840" height="204" rx="15" fill="#0b1726"/>
+  <g font-family="Arial, sans-serif" font-size="22" fill="#edf4fc">
+    <text x="30" y="43" font-weight="bold" font-size="26">Mean workflow latency</text>
+    <text x="808" y="43" text-anchor="end" fill="#7bf4d8" font-weight="bold">73.72% lower</text>
+    <g fill="#1c334a"><rect x="137" y="75" width="505" height="28" rx="4"/><rect x="137" y="135" width="505" height="28" rx="4"/></g>
+    <rect x="137" y="75" width="505" height="28" rx="4" fill="#89afff"/>
+    <rect x="137" y="135" width="132.72" height="28" rx="4" fill="#67e2d1"/>
+    <text x="30" y="97">1 slot</text>
+    <text x="30" y="157">4 slots</text>
+    <g text-anchor="end" font-weight="bold"><text x="808" y="97">1,247.62 ms</text><text x="808" y="157">327.89 ms</text></g>
+  </g>
+</svg>

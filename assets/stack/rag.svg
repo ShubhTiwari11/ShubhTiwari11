@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="78" height="32" viewBox="0 0 78 32" role="img" aria-label="RAG">
+  <title>RAG</title>
+  <rect x=".5" y=".5" width="77" height="31" rx="7" fill="#161f33" stroke="#454870"/>
+  <g transform="translate(7.5 5.5) scale(0.875)" fill="#BDA6FF"><g fill="none" stroke="#BDA6FF" stroke-width="2.1" stroke-linecap="round"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7M7 8h3M7 12h2M7 16h3"/><circle cx="16.5" cy="10" r="4.5"/><path d="m19.5 13.5 3 4"/></g></g>
+  <text x="35" y="20.55" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#f4f8ff">RAG</text>
+</svg>

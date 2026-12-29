@@ -18,6 +18,13 @@
     <circle cx="997" cy="110" r="25" fill="#12363c" stroke="#67e2d1"/>
   </g>
   <path d="M986 110l8 8 14-17" fill="none" stroke="#7bf4d8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#9bbcff"><circle cx="630" cy="110" r="5"/><circle cx="812" cy="44" r="6"/><circle cx="812" cy="176" r="6"/></g>
-  <circle cx="812" cy="110" r="6" fill="#69e2cf"/>
+  <circle cx="630" cy="110" r="5" fill="#9bbcff"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" fill="none">
+    <path d="M806 38l-6 6 6 6m12-12 6 6-6 6m-4-14-4 16" stroke="#b6ceff"/>
+    <g stroke="#7bf4d8">
+      <ellipse cx="812" cy="104" rx="10" ry="4"/>
+      <path d="M802 104v12c0 5.3 20 5.3 20 0v-12m-20 6c0 5.3 20 5.3 20 0"/>
+    </g>
+    <path d="M800 174v4m6-8v12m6-16v20m6-14v8m6-6v4" stroke="#b6ceff"/>
+  </g>
 </svg>
