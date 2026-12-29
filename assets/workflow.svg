@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">Shubh Tiwari</title>
+  <desc id="desc">Backend systems and applied AI. A workflow branches into three parallel tasks and rejoins.</desc>
+  <rect width="1080" height="220" rx="18" fill="#0b1726"/>
+  <path d="M590 33h462M590 55h462M590 77h462M590 99h462M590 121h462M590 143h462M590 165h462M590 187h462" fill="none" stroke="#2b4358" stroke-width="2.5" stroke-dasharray="2.5 19.5"/>
+  <g font-family="Arial, sans-serif">
+    <text x="48" y="107" font-size="70" letter-spacing="-2.3" font-weight="700" fill="#f3f8ff">Shubh Tiwari</text>
+    <text x="51" y="160" font-size="32" fill="#9beadf">Backend systems · Applied AI</text>
+  </g>
+  <g fill="none" stroke="#559bbd" stroke-width="3">
+    <path d="M630 110L997 110M660 110C724 110 701 44 765 44H856C924 44 891 110 966 110M660 110C724 110 701 176 765 176H856C924 176 891 110 966 110"/>
+  </g>
+  <g fill="#10253e" stroke="#89afff" stroke-width="3">
+    <circle cx="630" cy="110" r="15"/>
+    <rect x="786" y="26" width="52" height="36" rx="10"/>
+    <rect x="786" y="158" width="52" height="36" rx="10"/>
+    <rect x="786" y="92" width="52" height="36" rx="10" stroke="#67e2d1"/>
+    <circle cx="997" cy="110" r="25" fill="#12363c" stroke="#67e2d1"/>
+  </g>
+  <path d="M986 110l8 8 14-17" fill="none" stroke="#7bf4d8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#9bbcff"><circle cx="630" cy="110" r="5"/><circle cx="812" cy="44" r="6"/><circle cx="812" cy="176" r="6"/></g>
+  <circle cx="812" cy="110" r="6" fill="#69e2cf"/>
+</svg>
