@@ -1,6 +1,6 @@
 ![Shubh Tiwari — Backend systems and applied AI](assets/workflow.svg)
 
-I build backend services in **Java and TypeScript**. My projects explore how to recover interrupted work, handle competing requests and trace AI answers back to their sources.
+I build backend services in **Java, Python and TypeScript**. In [SentinelAI](https://github.com/ShubhTiwari11/SentinelAI), I use XGBoost to rank recent deployment changes when a Kubernetes workload fails.
 
 **B.Tech CSE ’27 · PSIT Kanpur** · Open to software engineering and backend roles
 
@@ -22,14 +22,21 @@ I build backend services in **Java and TypeScript**. My projects explore how to 
 
 ## 🚀 Selected projects
 
-| [**TaskFlow**](https://github.com/ShubhTiwari11/TaskFlow) | [**StayBook**](https://github.com/ShubhTiwari11/StayBook) | [**MeetEase**](https://github.com/ShubhTiwari11/MeetEase) |
-| :--- | :--- | :--- |
-| [![TaskFlow workflow dashboard](https://raw.githubusercontent.com/ShubhTiwari11/TaskFlow/main/docs/screenshots/dashboard.png)](https://github.com/ShubhTiwari11/TaskFlow) | [![StayBook booking form](https://raw.githubusercontent.com/ShubhTiwari11/StayBook/main/docs/screenshots/home.jpg)](https://github.com/ShubhTiwari11/StayBook) | [![MeetEase live transcript](https://raw.githubusercontent.com/ShubhTiwari11/MeetEase/main/docs/screenshots/live-recording-transcription.png)](https://github.com/ShubhTiwari11/MeetEase) |
-| Java workflow engine with parallel execution and worker recovery. | Hotel reservations with a unique claim for each room and night. | Live transcription and meeting Q&A with timestamped citations. |
-| [Scheduler](https://github.com/ShubhTiwari11/TaskFlow/blob/main/backend/src/main/java/io/taskflow/QueueStore.java) · [Benchmarks](https://github.com/ShubhTiwari11/TaskFlow/blob/main/BENCHMARKS.md) | [Booking logic](https://github.com/ShubhTiwari11/StayBook/blob/main/src/services/bookingService.js) · [Demo](https://staybook-a2jz.onrender.com/) | [Retrieval](https://github.com/ShubhTiwari11/MeetEase/blob/main/backend/src/services/ai/rag.service.ts) · [Demo](https://meetease-9mjh.onrender.com/) |
+| [**SentinelAI**](https://github.com/ShubhTiwari11/SentinelAI) | [**TaskFlow**](https://github.com/ShubhTiwari11/TaskFlow) |
+| :--- | :--- |
+| [![SentinelAI incident dashboard showing a synthetic replay](https://raw.githubusercontent.com/ShubhTiwari11/SentinelAI/main/docs/screenshots/overview-1440.png)](https://github.com/ShubhTiwari11/SentinelAI) | [![TaskFlow workflow dashboard](https://raw.githubusercontent.com/ShubhTiwari11/TaskFlow/main/docs/screenshots/dashboard.png)](https://github.com/ShubhTiwari11/TaskFlow) |
+| Ranks recent Kubernetes deployments to help engineers investigate incidents. | Java workflow engine with parallel execution and worker recovery. |
+| [Architecture](https://github.com/ShubhTiwari11/SentinelAI#architecture-and-original-work) · [Evaluation](https://github.com/ShubhTiwari11/SentinelAI#evaluation) | [Scheduler](https://github.com/ShubhTiwari11/TaskFlow/blob/main/backend/src/main/java/io/taskflow/QueueStore.java) · [Benchmarks](https://github.com/ShubhTiwari11/TaskFlow/blob/main/BENCHMARKS.md) |
+
+| [**MeetEase**](https://github.com/ShubhTiwari11/MeetEase) | [**StayBook**](https://github.com/ShubhTiwari11/StayBook) |
+| :--- | :--- |
+| [![MeetEase live transcript](https://raw.githubusercontent.com/ShubhTiwari11/MeetEase/main/docs/screenshots/live-recording-transcription.png)](https://github.com/ShubhTiwari11/MeetEase) | [![StayBook booking form](https://raw.githubusercontent.com/ShubhTiwari11/StayBook/main/docs/screenshots/home.jpg)](https://github.com/ShubhTiwari11/StayBook) |
+| Live transcription and meeting Q&A with timestamped citations. | Hotel reservations with a unique claim for each room and night. |
+| [Retrieval](https://github.com/ShubhTiwari11/MeetEase/blob/main/backend/src/services/ai/rag.service.ts) · [Demo](https://meetease-9mjh.onrender.com/) | [Booking logic](https://github.com/ShubhTiwari11/StayBook/blob/main/src/services/bookingService.js) · [Demo](https://staybook-a2jz.onrender.com/) |
 
 ### What I tested
 
+- **SentinelAI** · In [12 controlled Kubernetes trials](https://github.com/ShubhTiwari11/SentinelAI#evaluation), XGBoost and a simple ownership rule both ranked the injected fault first. On 200 synthetic cases, XGBoost ranked the fault first in **68%** of cases.
 - **TaskFlow** · In a [two-worker crash test](https://github.com/ShubhTiwari11/TaskFlow/blob/main/ENGINEERING_AUDIT.md), the surviving worker finished the interrupted task in **27.8 seconds** without repeating the other branch.
 - **StayBook** · The [concurrency test](https://github.com/ShubhTiwari11/StayBook/blob/main/tests/api.test.js) sends **8 requests** for the same stay and expects **1 confirmation and 7 conflicts**. [API guide](https://github.com/ShubhTiwari11/StayBook/blob/main/docs/API.md)
 - **MeetEase** · [Five retrieval tests](https://github.com/ShubhTiwari11/MeetEase/blob/main/backend/src/__tests__/rag.test.ts) cover index reuse, access control and how the service handles answers without valid citations.
