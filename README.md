@@ -1,6 +1,6 @@
 ![Shubh Tiwari — Backend systems and applied AI](assets/workflow.svg)
 
-I build backend services in **Java, Python and TypeScript**. In [SentinelAI](https://github.com/ShubhTiwari11/SentinelAI), I use XGBoost to rank recent deployment changes when a Kubernetes workload fails.
+I build backend services in **Java, Python and TypeScript**. My work focuses on concurrency, fault recovery in distributed systems and evaluating AI applications.
 
 **B.Tech CSE ’27 · PSIT Kanpur** · Open to software engineering and backend roles
 
@@ -8,17 +8,23 @@ I build backend services in **Java, Python and TypeScript**. In [SentinelAI](htt
 
 ## 🛠️ Tech stack
 
-**Languages & data**  
-![Java](assets/stack/java.svg) ![TypeScript](assets/stack/typescript.svg) ![JavaScript](assets/stack/javascript.svg) ![Python](assets/stack/python.svg) ![PostgreSQL](assets/stack/postgresql.svg) ![MongoDB](assets/stack/mongodb.svg) ![Redis](assets/stack/redis.svg)
+**Languages**  
+![Java](assets/stack/java.svg) ![Python](assets/stack/python.svg) ![TypeScript](assets/stack/typescript.svg) ![JavaScript](assets/stack/javascript.svg)
 
 **Backend & web**  
-![Spring Boot](assets/stack/springboot.svg) ![Node.js](assets/stack/nodejs.svg) ![Express](assets/stack/express.svg) ![Socket.IO](assets/stack/socketdotio.svg) ![React](assets/stack/react.svg) ![Tailwind](assets/stack/tailwindcss.svg) ![Vite](assets/stack/vitejs.svg)
+![Spring Boot](assets/stack/springboot.svg) ![FastAPI](assets/stack/fastapi.svg) ![Node.js](assets/stack/nodejs.svg) ![Express](assets/stack/express.svg) ![Socket.IO](assets/stack/socketdotio.svg) ![React](assets/stack/react.svg) ![Tailwind](assets/stack/tailwindcss.svg) ![Vite](assets/stack/vitejs.svg)
 
-**Applied AI**  
-![LangChain.js](assets/stack/langchain.svg) ![Gemini](assets/stack/googlegemini.svg) ![Whisper](assets/stack/whisper.svg) ![RAG](assets/stack/rag.svg)
+**Databases & messaging**  
+![PostgreSQL](assets/stack/postgresql.svg) ![MySQL](assets/stack/mysql.svg) ![MongoDB](assets/stack/mongodb.svg) ![Redis](assets/stack/redis.svg) ![pgvector](assets/stack/pgvector.svg) ![Kafka](assets/stack/apachekafka.svg) ![RabbitMQ](assets/stack/rabbitmq.svg)
+
+**Machine learning & applied AI**  
+![XGBoost](assets/stack/xgboost.svg) ![MLflow](assets/stack/mlflow.svg) ![LangChain.js](assets/stack/langchain.svg) ![Gemini](assets/stack/googlegemini.svg) ![Whisper](assets/stack/whisper.svg) ![RAG](assets/stack/rag.svg)
+
+**Infrastructure & monitoring**  
+![Docker](assets/stack/docker.svg) ![Kubernetes](assets/stack/kubernetes.svg) ![Prometheus](assets/stack/prometheus.svg) ![Grafana](assets/stack/grafana.svg)
 
 **Testing & delivery**  
-![JUnit 5](assets/stack/junit.svg) ![Vitest](assets/stack/vitest.svg) ![Playwright](assets/stack/playwright.svg) ![Docker](assets/stack/docker.svg) ![GitHub Actions](assets/stack/githubactions.svg) ![Git](assets/stack/git.svg)
+![JUnit 5](assets/stack/junit.svg) ![pytest](assets/stack/pytest.svg) ![Vitest](assets/stack/vitest.svg) ![Playwright](assets/stack/playwright.svg) ![GitHub Actions](assets/stack/githubactions.svg) ![Git](assets/stack/git.svg)
 
 ## 🚀 Selected projects
 
