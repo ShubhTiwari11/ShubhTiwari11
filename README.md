@@ -38,7 +38,7 @@ I build backend services in **Java, Python and TypeScript**. My work focuses on 
 | :--- | :--- |
 | [![MeetEase live transcript](https://raw.githubusercontent.com/ShubhTiwari11/MeetEase/main/docs/screenshots/live-recording-transcription.png)](https://github.com/ShubhTiwari11/MeetEase) | [![StayBook booking form](https://raw.githubusercontent.com/ShubhTiwari11/StayBook/main/docs/screenshots/home.jpg)](https://github.com/ShubhTiwari11/StayBook) |
 | Live transcription and meeting Q&A with timestamped citations. | Hotel reservations with a unique claim for each room and night. |
-| [Retrieval](https://github.com/ShubhTiwari11/MeetEase/blob/main/backend/src/services/ai/rag.service.ts) · [Demo](https://meetease-9mjh.onrender.com/) | [Booking logic](https://github.com/ShubhTiwari11/StayBook/blob/main/src/services/bookingService.js) · [Demo](https://staybook-a2jz.onrender.com/) |
+| [Retrieval](https://github.com/ShubhTiwari11/MeetEase/blob/main/backend/src/services/ai/rag.service.ts) · [Demo](https://shubh-tiwari.vercel.app/meetease.html) | [Booking logic](https://github.com/ShubhTiwari11/StayBook/blob/main/src/services/bookingService.js) · [Demo](https://shubh-tiwari.vercel.app/staybook.html) |
 
 ### What I tested
 
